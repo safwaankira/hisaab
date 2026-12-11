@@ -1,0 +1,28 @@
+{
+  "source": "deepseek-chat via https://hisaab-settle.netlify.app, recorded 2026-12-11",
+  "samples": {
+    "Goa trip": {
+      "recorded": "root = Screen(\"Goa hisaab\", [\"Rahul\", \"Priya\", \"Aman\", \"You\"], [ledger, plan, note, next])\ne1 = Expense(\"Airport cab\", 2400, \"Rahul\", [\"Rahul\", \"Priya\", \"Aman\", \"You\"], \"travel\")\ne2 = Expense(\"Dinner at Brittos\", 3600, \"You\", [\"Rahul\", \"Aman\", \"You\"], \"food\")\ne3 = Expense(\"Villa booking\", 9000, \"Aman\", [\"Rahul\", \"Priya\", \"Aman\", \"You\"], \"stay\")\ne4 = Expense(\"Scooty rent\", 1600, \"Priya\", [\"Priya\", \"Aman\"], \"travel\")\ne5 = Expense(\"Beers\", 1250, \"Rahul\", [\"Rahul\", \"Priya\", \"Aman\", \"You\"], \"food\")\nledger = Ledger([e1, e2, e3, e4, e5])\nplan = Settle([e1, e2, e3, e4, e5])\nnote = Note(\"Priya skipped the Brittos dinner, so she is left out of that bill. Beers are split among all four; tap a name on that row if fewer people drank.\")\nnext = FollowUps([\"What do I owe?\", \"Where did the money go?\", \"Who spent the most?\"])",
+      "followUps": {
+        "What do I owe?": "root = Screen(\"Goa hisaab\", [\"Rahul\", \"Priya\", \"Aman\", \"You\"], [mine, plan, next])\nmine = PersonView(\"You\", [e1, e2, e3, e4, e5])\nplan = Settle([e1, e2, e3, e4, e5])\nnext = FollowUps([\"Where did the money go?\", \"Who spent the most?\", \"Show the full ledger\"])",
+        "Where did the money go?": "root = Screen(\"Goa hisaab\", [\"Rahul\", \"Priya\", \"Aman\", \"You\"], [ledger, breakdown, next])\nbreakdown = Breakdown([e1, e2, e3, e4, e5], \"category\")\nnext = FollowUps([\"Who spent the most?\", \"Settle up\", \"What do I owe?\"])",
+        "Who spent the most?": "root = Screen(\"Goa hisaab\", [\"Rahul\", \"Priya\", \"Aman\", \"You\"], [spend, next])\nspend = Breakdown([e1, e2, e3, e4, e5], \"payer\")\nnext = FollowUps([\"Who owes whom?\", \"Where did the money go?\"])"
+      }
+    },
+    "Flat, this month": {
+      "recorded": "root = Screen(\"Flat 302 November\", [\"Sneha\", \"Karthik\", \"You\"], [ledger, plan, note, next])\ne1 = Expense(\"Wifi\", 1179, \"Sneha\", [\"Sneha\", \"Karthik\", \"You\"], \"other\")\ne2 = Expense(\"Maid\", 3000, \"Karthik\", [\"Sneha\", \"Karthik\", \"You\"], \"other\")\ne3 = Expense(\"Electricity\", 2840, \"You\", [\"Karthik\", \"You\"], \"other\")\ne4 = Expense(\"Bigbasket groceries\", 4210, \"Sneha\", [\"Sneha\", \"Karthik\", \"You\"], \"food\")\ne5 = Expense(\"Gas cylinder\", 1103, \"Karthik\", [\"Sneha\", \"Karthik\", \"You\"], \"other\")\nledger = Ledger([e1, e2, e3, e4, e5])\nplan = Settle([e1, e2, e3, e4, e5])\nnote = Note(\"Electricity is split only between Karthik and you, since the ACs were in your two rooms.\")\nnext = FollowUps([\"What do I owe?\", \"Where did the money go?\", \"How much did Sneha spend?\"])",
+      "followUps": {
+        "What do I owe?": "root = Screen(\"Flat 302 November\", [\"Sneha\", \"Karthik\", \"You\"], [mine, plan, next])\nmine = PersonView(\"You\", [e1, e2, e3, e4, e5])\nplan = Settle([e1, e2, e3, e4, e5])\nnext = FollowUps([\"How much did Sneha spend?\", \"Where did the money go?\"])",
+        "Where did the money go?": "root = Screen(\"Flat 302 November\", [\"Sneha\", \"Karthik\", \"You\"], [breakdown, next])\nbreakdown = Breakdown([e1, e2, e3, e4, e5], \"category\")\nnext = FollowUps([\"Who pays whom?\", \"How much did Sneha spend?\", \"What do I owe?\"])",
+        "How much did Sneha spend?": "root = Screen(\"Flat 302 November\", [\"Sneha\", \"Karthik\", \"You\"], [sneha, plan, next])\nsneha = PersonView(\"Sneha\", [e1, e2, e3, e4, e5])\nplan = Settle([e1, e2, e3, e4, e5])\nnext = FollowUps([\"What do I owe?\", \"Where did the money go?\", \"Show the full ledger\"])"
+      }
+    },
+    "Office lunch": {
+      "recorded": "root = Screen(\"Paradise Biryani team lunch\", [\"You\", \"Farhan\", \"Divya\", \"Meenal\", \"Joseph\"], [ledger, plan, note, next])\ne1 = Expense(\"Team lunch at Paradise Biryani\", 5460, \"You\", [\"You\", \"Farhan\", \"Divya\", \"Meenal\"], \"food\")\ne2 = Expense(\"Joseph's own order\", 440, \"Joseph\", [\"Joseph\"], \"food\")\nledger = Ledger([e1, e2])\nplan = Settle([e1, e2])\nnote = Note(\"Joseph paid for his own order, so he is left out of the biryani bill.\")\nnext = FollowUps([\"How much did each person spend?\", \"Where did the money go?\"])",
+      "followUps": {
+        "How much did each person spend?": "root = Screen(\"Paradise Biryani team lunch\", [\"You\", \"Farhan\", \"Divya\", \"Meenal\", \"Joseph\"], [ledger, plan, note, next])\nledger = Ledger([e1, e2])\nplan = Settle([e1, e2])\nnote = Note(\"Joseph paid for his own order, so he is left out of the biryani bill.\")\nnext = FollowUps([\"Who owes me what?\", \"Where did the money go?\"])",
+        "Where did the money go?": "root = Screen(\"Paradise Biryani team lunch\", [\"You\", \"Farhan\", \"Divya\", \"Meenal\", \"Joseph\"], [ledger, plan, note, breakdown, next])\nbreakdown = Breakdown([e1, e2], \"category\")"
+      }
+    }
+  }
+}

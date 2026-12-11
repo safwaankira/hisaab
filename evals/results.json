@@ -1,0 +1,78 @@
+{
+  "summary": {
+    "site": "https://hisaab-settle.netlify.app",
+    "model": "deepseek-chat",
+    "date": "2026-12-11",
+    "cases": 11,
+    "casesExact": 11,
+    "validOpenUILang": 11
+  },
+  "results": [
+    {
+      "id": "two-people",
+      "exact": true,
+      "parseErrors": 0,
+      "output": "root = Screen(\"Movie night\", [\"You\", \"Neha\"], [ledger, plan, next])\ne1 = Expense(\"Movie tickets\", 640, \"You\", [\"You\", \"Neha\"], \"fun\")\ne2 = Expense(\"Popcorn\", 380, \"Neha\", [\"You\", \"Neha\"], \"food\")\nledger = Ledger([e1, e2])\nplan = Settle([e1, e2])\nnext = FollowUps([\"What do I owe Neha?\", \"Where did the money go?\"])"
+    },
+    {
+      "id": "someone-skipped",
+      "exact": true,
+      "parseErrors": 0,
+      "output": "root = Screen(\"Manali trip\", [\"Arjun\", \"Kavya\", \"Zoya\", \"Dev\"], [ledger, plan, next])\ne1 = Expense(\"Hotel\", 12000, \"Arjun\", [\"Arjun\", \"Kavya\", \"Zoya\", \"Dev\"], \"stay\")\ne2 = Expense(\"Rafting\", 3200, \"Kavya\", [\"Arjun\", \"Kavya\", \"Zoya\"], \"fun\")\ne3 = Expense(\"Bonfire dinner\", 1800, \"Zoya\", [\"Arjun\", \"Kavya\", \"Zoya\", \"Dev\"], \"food\")\nledger = Ledger([e1, e2, e3])\nplan = Settle([e1, e2, e3])\nnext = FollowUps([\"What do I owe?\", \"Where did the money go?\", \"How much did Arjun spend?\"])"
+    },
+    {
+      "id": "own-items",
+      "exact": true,
+      "parseErrors": 0,
+      "output": "root = Screen(\"Dinner bill\", [\"Nikhil\", \"Sara\", \"You\", \"Imran\"], [ledger, plan, note, next])\ne1 = Expense(\"Dinner\", 2700, \"Nikhil\", [\"Nikhil\", \"Sara\", \"You\"], \"food\")\ne2 = Expense(\"Coke\", 90, \"Imran\", [\"Imran\"], \"food\")\nledger = Ledger([e1, e2])\nplan = Settle([e1, e2])\nnote = Note(\"Imran paid for his own coke, so he is left out of the dinner split.\")\nnext = FollowUps([\"What do I owe Nikhil?\", \"Who owes whom?\", \"Where did the money go?\"])"
+    },
+    {
+      "id": "hinglish",
+      "exact": true,
+      "parseErrors": 0,
+      "output": "root = Screen(\"Petrol, toll aur dhaba\", [\"You\", \"Rohit\", \"Sameer\"], [ledger, plan, next])\ne1 = Expense(\"Petrol\", 1500, \"You\", [\"You\", \"Rohit\", \"Sameer\"], \"travel\")\ne2 = Expense(\"Toll\", 420, \"Rohit\", [\"You\", \"Rohit\", \"Sameer\"], \"travel\")\ne3 = Expense(\"Dhaba khana\", 960, \"Sameer\", [\"You\", \"Rohit\", \"Sameer\"], \"food\")\nledger = Ledger([e1, e2, e3])\nplan = Settle([e1, e2, e3])\nnext = FollowUps([\"What do I owe?\", \"Where did the money go?\"])"
+    },
+    {
+      "id": "commas-and-symbols",
+      "exact": true,
+      "parseErrors": 0,
+      "output": "root = Screen(\"Flat rent and deposit\", [\"Ananya\", \"Vivek\", \"Tara\"], [ledger, plan, next])\ne1 = Expense(\"Rent\", 36000, \"Ananya\", [\"Ananya\", \"Vivek\", \"Tara\"], \"stay\")\ne2 = Expense(\"Deposit top-up\", 5000, \"Vivek\", [\"Ananya\", \"Vivek\", \"Tara\"], \"stay\")\nledger = Ledger([e1, e2])\nplan = Settle([e1, e2])\nnext = FollowUps([\"What does Tara owe?\", \"Who owes whom?\", \"Where did the money go?\"])"
+    },
+    {
+      "id": "paid-for-one-other",
+      "exact": true,
+      "parseErrors": 0,
+      "output": "root = Screen(\"Cab and cake\", [\"Pooja\", \"Lata\", \"You\"], [ledger, plan, next])\ne1 = Expense(\"Cab home for You\", 700, \"Pooja\", [\"You\"], \"travel\")\ne2 = Expense(\"Cake\", 1200, \"You\", [\"Pooja\", \"Lata\", \"You\"], \"food\")\nledger = Ledger([e1, e2])\nplan = Settle([e1, e2])\nnext = FollowUps([\"What do I owe Pooja?\", \"What does Pooja owe me?\", \"Where did the money go?\"])"
+    },
+    {
+      "id": "decimals",
+      "exact": true,
+      "parseErrors": 0,
+      "output": "root = Screen(\"Uber and chai\", [\"Kiran\", \"You\", \"Joy\"], [ledger, plan, next])\ne1 = Expense(\"Uber\", 348.50, \"Kiran\", [\"Kiran\", \"You\", \"Joy\"], \"travel\")\ne2 = Expense(\"Chai\", 62.25, \"You\", [\"Kiran\", \"You\", \"Joy\"], \"food\")\nledger = Ledger([e1, e2])\nplan = Settle([e1, e2])\nnext = FollowUps([\"What do I owe?\", \"Who owes whom?\"])"
+    },
+    {
+      "id": "noise",
+      "exact": true,
+      "parseErrors": 0,
+      "output": "root = Screen(\"Night out\", [\"Tanvi\", \"Deepak\", \"You\"], [ledger, plan, next])\ne1 = Expense(\"Bar tab\", 4540, \"Tanvi\", [\"Tanvi\", \"Deepak\", \"You\"], \"food\")\ne2 = Expense(\"Cab\", 600, \"Deepak\", [\"Tanvi\", \"Deepak\", \"You\"], \"travel\")\nledger = Ledger([e1, e2])\nplan = Settle([e1, e2])\nnext = FollowUps([\"What do I owe?\", \"Who owes whom?\"])"
+    },
+    {
+      "id": "couple-subset",
+      "exact": true,
+      "parseErrors": 0,
+      "output": "root = Screen(\"Cricket turf and drinks\", [\"Harsh\", \"Yash\", \"Omar\", \"Ben\", \"Ravi\", \"Sid\"], [ledger, plan, next])\ne1 = Expense(\"Cricket turf booking\", 2400, \"Harsh\", [\"Harsh\", \"Yash\", \"Omar\", \"Ben\", \"Ravi\", \"Sid\"], \"fun\")\ne2 = Expense(\"Drinks after\", 900, \"Omar\", [\"Omar\", \"Ben\", \"Sid\"], \"food\")\nledger = Ledger([e1, e2])\nplan = Settle([e1, e2])\nnext = FollowUps([\"Who owes whom?\", \"What did Harsh pay?\", \"Where did the money go?\"])"
+    },
+    {
+      "id": "many-small",
+      "exact": true,
+      "parseErrors": 0,
+      "output": "root = Screen(\"Goa day 2\", [\"Isha\", \"Mohit\", \"You\"], [ledger, plan, note, next])\ne1 = Expense(\"Breakfast\", 540, \"Isha\", [\"Isha\", \"Mohit\", \"You\"], \"food\")\ne2 = Expense(\"Ferry\", 200, \"Isha\", [\"Isha\", \"Mohit\", \"You\"], \"travel\")\ne3 = Expense(\"Lunch\", 1320, \"You\", [\"Isha\", \"Mohit\", \"You\"], \"food\")\ne4 = Expense(\"Sunscreen\", 450, \"Mohit\", [\"Isha\", \"Mohit\"], \"shopping\")\ne5 = Expense(\"Dinner\", 2100, \"Mohit\", [\"Isha\", \"Mohit\", \"You\"], \"food\")\nledger = Ledger([e1, e2, e3, e4, e5])\nplan = Settle([e1, e2, e3, e4, e5])\nnote = Note(\"Sunscreen is split only between Isha and Mohit; everything else is split three ways.\")\nnext = FollowUps([\"What do I owe?\", \"Where did the money go?\", \"How much did Mohit spend?\"])"
+    },
+    {
+      "id": "same-table-own-bill",
+      "exact": true,
+      "parseErrors": 0,
+      "output": "root = Screen(\"Team lunch at Paradise Biryani\", [\"You\", \"Farhan\", \"Divya\", \"Joseph\", \"Meenal\"], [ledger, plan, note, next])\ne1 = Expense(\"Team lunch at Paradise Biryani\", 5460, \"You\", [\"You\", \"Farhan\", \"Divya\", \"Meenal\"], \"food\")\ne2 = Expense(\"Paneer dish\", 380, \"Joseph\", [\"Joseph\"], \"food\")\ne3 = Expense(\"Lassi\", 60, \"Joseph\", [\"Joseph\"], \"food\")\nledger = Ledger([e1, e2, e3])\nplan = Settle([e1, e2, e3])\nnote = Note(\"Joseph paid for his own paneer and lassi, so he is left out of the main lunch bill.\")\nnext = FollowUps([\"What does each person owe me?\", \"Where did the money go?\"])"
+    }
+  ]
+}

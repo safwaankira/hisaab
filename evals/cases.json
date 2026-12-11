@@ -1,0 +1,369 @@
+[
+  {
+    "id": "two-people",
+    "chat": "movie tickets 640 i paid, popcorn 380 neha paid. just us two",
+    "people": [
+      "You",
+      "Neha"
+    ],
+    "expenses": [
+      {
+        "amount": 640,
+        "paidBy": "You",
+        "splitAmong": [
+          "You",
+          "Neha"
+        ]
+      },
+      {
+        "amount": 380,
+        "paidBy": "Neha",
+        "splitAmong": [
+          "You",
+          "Neha"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "someone-skipped",
+    "chat": "manali trip: arjun paid 12000 for the hotel for all 4 (arjun, kavya, zoya, dev). kavya paid 3200 for rafting but dev didnt do rafting. zoya paid 1800 for the bonfire dinner, everyone ate",
+    "people": [
+      "Arjun",
+      "Kavya",
+      "Zoya",
+      "Dev"
+    ],
+    "expenses": [
+      {
+        "amount": 12000,
+        "paidBy": "Arjun",
+        "splitAmong": [
+          "Arjun",
+          "Kavya",
+          "Zoya",
+          "Dev"
+        ]
+      },
+      {
+        "amount": 3200,
+        "paidBy": "Kavya",
+        "splitAmong": [
+          "Arjun",
+          "Kavya",
+          "Zoya"
+        ]
+      },
+      {
+        "amount": 1800,
+        "paidBy": "Zoya",
+        "splitAmong": [
+          "Arjun",
+          "Kavya",
+          "Zoya",
+          "Dev"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "own-items",
+    "chat": "dinner bill 2700 on nikhil's card for nikhil, sara and me. imran came late and only had a coke, 90, which he paid himself",
+    "people": [
+      "Nikhil",
+      "Sara",
+      "You",
+      "Imran"
+    ],
+    "expenses": [
+      {
+        "amount": 2700,
+        "paidBy": "Nikhil",
+        "splitAmong": [
+          "Nikhil",
+          "Sara",
+          "You"
+        ]
+      },
+      {
+        "amount": 90,
+        "paidBy": "Imran",
+        "splitAmong": [
+          "Imran"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "hinglish",
+    "chat": "bhai hisaab kar de. petrol 1500 maine dala, toll 420 rohit ne diya, dhaba pe khana 960 sameer ne. hum teeno the",
+    "people": [
+      "You",
+      "Rohit",
+      "Sameer"
+    ],
+    "expenses": [
+      {
+        "amount": 1500,
+        "paidBy": "You",
+        "splitAmong": [
+          "You",
+          "Rohit",
+          "Sameer"
+        ]
+      },
+      {
+        "amount": 420,
+        "paidBy": "Rohit",
+        "splitAmong": [
+          "You",
+          "Rohit",
+          "Sameer"
+        ]
+      },
+      {
+        "amount": 960,
+        "paidBy": "Sameer",
+        "splitAmong": [
+          "You",
+          "Rohit",
+          "Sameer"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "commas-and-symbols",
+    "chat": "Rent ₹36,000 paid by Ananya. Deposit top-up Rs. 5,000 paid by Vivek. Flat is Ananya, Vivek and Tara.",
+    "people": [
+      "Ananya",
+      "Vivek",
+      "Tara"
+    ],
+    "expenses": [
+      {
+        "amount": 36000,
+        "paidBy": "Ananya",
+        "splitAmong": [
+          "Ananya",
+          "Vivek",
+          "Tara"
+        ]
+      },
+      {
+        "amount": 5000,
+        "paidBy": "Vivek",
+        "splitAmong": [
+          "Ananya",
+          "Vivek",
+          "Tara"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "paid-for-one-other",
+    "chat": "pooja paid 700 for my cab home, just mine. I paid 1200 for the cake for pooja, me and lata",
+    "people": [
+      "Pooja",
+      "You",
+      "Lata"
+    ],
+    "expenses": [
+      {
+        "amount": 700,
+        "paidBy": "Pooja",
+        "splitAmong": [
+          "You"
+        ]
+      },
+      {
+        "amount": 1200,
+        "paidBy": "You",
+        "splitAmong": [
+          "Pooja",
+          "You",
+          "Lata"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "decimals",
+    "chat": "uber 348.50 paid by kiran, chai 62.25 paid by me, we are kiran me and joy",
+    "people": [
+      "Kiran",
+      "You",
+      "Joy"
+    ],
+    "expenses": [
+      {
+        "amount": 348.5,
+        "paidBy": "Kiran",
+        "splitAmong": [
+          "Kiran",
+          "You",
+          "Joy"
+        ]
+      },
+      {
+        "amount": 62.25,
+        "paidBy": "You",
+        "splitAmong": [
+          "Kiran",
+          "You",
+          "Joy"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "noise",
+    "chat": "lol what a night 😂 ok so tanvi paid the bar tab 4,450. no wait 4,540. and deepak got the cab 600. it was tanvi deepak and me. also happy birthday deepak!!",
+    "people": [
+      "Tanvi",
+      "Deepak",
+      "You"
+    ],
+    "expenses": [
+      {
+        "amount": 4540,
+        "paidBy": "Tanvi",
+        "splitAmong": [
+          "Tanvi",
+          "Deepak",
+          "You"
+        ]
+      },
+      {
+        "amount": 600,
+        "paidBy": "Deepak",
+        "splitAmong": [
+          "Tanvi",
+          "Deepak",
+          "You"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "couple-subset",
+    "chat": "cricket turf booking 2400 paid by harsh for 6 of us: harsh, yash, omar, ben, ravi, sid. drinks after 900 paid by omar, only omar ben and sid stayed",
+    "people": [
+      "Harsh",
+      "Yash",
+      "Omar",
+      "Ben",
+      "Ravi",
+      "Sid"
+    ],
+    "expenses": [
+      {
+        "amount": 2400,
+        "paidBy": "Harsh",
+        "splitAmong": [
+          "Harsh",
+          "Yash",
+          "Omar",
+          "Ben",
+          "Ravi",
+          "Sid"
+        ]
+      },
+      {
+        "amount": 900,
+        "paidBy": "Omar",
+        "splitAmong": [
+          "Omar",
+          "Ben",
+          "Sid"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "many-small",
+    "chat": "goa day 2\nbreakfast 540 - isha\nferry 200 - isha\nlunch 1320 - me\nsunscreen 450 - mohit (only isha and mohit used it)\ndinner 2100 - mohit\nall three of us otherwise",
+    "people": [
+      "Isha",
+      "You",
+      "Mohit"
+    ],
+    "expenses": [
+      {
+        "amount": 540,
+        "paidBy": "Isha",
+        "splitAmong": [
+          "Isha",
+          "You",
+          "Mohit"
+        ]
+      },
+      {
+        "amount": 200,
+        "paidBy": "Isha",
+        "splitAmong": [
+          "Isha",
+          "You",
+          "Mohit"
+        ]
+      },
+      {
+        "amount": 1320,
+        "paidBy": "You",
+        "splitAmong": [
+          "Isha",
+          "You",
+          "Mohit"
+        ]
+      },
+      {
+        "amount": 450,
+        "paidBy": "Mohit",
+        "splitAmong": [
+          "Isha",
+          "Mohit"
+        ]
+      },
+      {
+        "amount": 2100,
+        "paidBy": "Mohit",
+        "splitAmong": [
+          "Isha",
+          "You",
+          "Mohit"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "same-table-own-bill",
+    "chat": "team lunch at paradise biryani, I put 5460 on my card. me, farhan, divya, joseph, meenal. joseph is veg so he only had the 380 paneer thing and a 60 rs lassi, he paid cash for that himself. who owes me what",
+    "people": [
+      "You",
+      "Farhan",
+      "Divya",
+      "Joseph",
+      "Meenal"
+    ],
+    "expenses": [
+      {
+        "amount": 5460,
+        "paidBy": "You",
+        "splitAmong": [
+          "You",
+          "Farhan",
+          "Divya",
+          "Meenal"
+        ]
+      },
+      {
+        "amount": 440,
+        "paidBy": "Joseph",
+        "splitAmong": [
+          "Joseph"
+        ]
+      }
+    ]
+  }
+]
