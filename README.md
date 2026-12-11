@@ -5,7 +5,7 @@ Paste the messy "who paid what" chat from your group. Hisaab answers with a ledg
 | | |
 | --- | --- |
 | **Try it, no login** | https://hisaab-settle.netlify.app (an example plays on load; tap "Flat, this month" for the live model) |
-| **Demo video (41 s)** | https://youtu.be/enHYLuAQcSk |
+| **Demo video (40 s)** | https://youtu.be/b9TgS4-o3QE |
 | **Built for** | [Burn the Chat](https://www.burnthechat.com), OpenUI's buildathon. Track: Application |
 | **Built at the event** | Everything in this repo, 11 Dec 2026 |
 | **Built on** | [OpenUI](https://github.com/thesysdev/openui) (`@openuidev/react-lang`), MIT |
