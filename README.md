@@ -2,9 +2,13 @@
 
 Paste the messy "who paid what" chat from your group. Hisaab answers with a ledger you can tap and a settle-up plan with UPI QR codes, not a wall of text.
 
-**Try it now, no login:** https://hisaab-settle.netlify.app (tap "Goa trip")
-
-Built for [Burn the Chat](https://www.burnthechat.com), OpenUI's buildathon. Track: Application.
+| | |
+| --- | --- |
+| **Try it, no login** | https://hisaab-settle.netlify.app (an example plays on load; tap "Flat, this month" for the live model) |
+| **Demo video (41 s)** | https://youtu.be/enHYLuAQcSk |
+| **Built for** | [Burn the Chat](https://www.burnthechat.com), OpenUI's buildathon. Track: Application |
+| **Built at the event** | Everything in this repo, 11 Dec 2026 |
+| **Built on** | [OpenUI](https://github.com/thesysdev/openui) (`@openuidev/react-lang`), MIT |
 
 ![Hisaab turning a pasted trip chat into a settle-up ledger](public/og.png)
 
