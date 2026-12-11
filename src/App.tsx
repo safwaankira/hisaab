@@ -140,12 +140,12 @@ export function App() {
         <p className="mark">
           <span lang="hi">हिसाब</span> Hisaab
         </p>
-        <p className="tag">Paste the group chat. Get the settle-up.</p>
+        <p className="tag">Paste the group chat and get the settle-up.</p>
       </header>
 
       <main>
         <section className="mess" aria-label="Your chat">
-          <h2 className="label">1. The mess</h2>
+          <h2 className="label">Your chat</h2>
           <div className="tries">
             <span>Try one:</span>
             {samples.map((s) => (
@@ -185,14 +185,13 @@ export function App() {
             </button>
           </form>
           <p className="fine">
-            The model only reads the chat and lists the expenses. Every share and payment is worked out by plain code you can read in{" "}
-            <a href="https://github.com/safwaankira/hisaab/blob/main/src/settle.ts">settle.ts</a>. Your chat is not stored; the server only counts requests for its daily cap.
+            The model only lists the expenses. Plain code in <a href="https://github.com/safwaankira/hisaab/blob/main/src/settle.ts">settle.ts</a> does the maths. Chats are not stored.
           </p>
         </section>
 
         <section className="answer" aria-label="The settle-up" ref={boardRef}>
           <h2 className="label">
-            2. The hisaab
+            The hisaab
             {source !== "idle" && (
               <span className={"src " + source}>
                 {source === "live" ? "live model" : source === "example" ? "example, recorded reply" : "recorded reply, live model is off"}
@@ -209,7 +208,7 @@ export function App() {
               <p lang="hi" aria-hidden="true">
                 श्री
               </p>
-              <p>{streaming ? "Opening a fresh page…" : "Your settle-up shows up here as a ledger you can tap, not a wall of text."}</p>
+              <p>{streaming ? "Opening a fresh page…" : "Your settle-up appears here."}</p>
             </div>
           )}
           <BoardContext.Provider value={board}>

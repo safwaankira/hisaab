@@ -73,7 +73,6 @@ function symbolFor(currency: unknown): string {
 }
 
 const TAGS = ["food", "travel", "stay", "fun", "shopping", "other"] as const;
-const TAG_MARK: Record<string, string> = { food: "खाना", travel: "सफ़र", stay: "ठहरना", fun: "मस्ती", shopping: "ख़रीद", other: "बाक़ी" };
 
 /* ---------- Expense: one line of the ledger. Data only; blocks decide how to show it ---------- */
 
@@ -110,14 +109,13 @@ const Ledger = defineComponent({
       });
     return (
       <section className="block ledger" aria-label="Expenses">
-        <h2>
-          <span>खर्चा</span> Expenses
+        <h2>Expenses
         </h2>
         <ol>
           {rows.map((e) => (
             <li key={e.id} className={(isValid(e) ? "" : "pending") + (changed[e.id] ? " fresh" : "")}>
               <div className="row-top">
-                <span className="tag" title={e.tag}>{TAG_MARK[e.tag ?? "other"] ?? TAG_MARK.other}</span>
+                <span className="tag">{e.tag ?? "other"}</span>
                 <span className="what">
                   {e.what || "…"}
                   {changed[e.id] && <em className="flag">{changed[e.id]}</em>}
@@ -144,7 +142,7 @@ const Ledger = defineComponent({
           <span>Total</span>
           <span className="amt">{rupees(total(rows), symbol)}</span>
         </p>
-        <p className="hint">Tap a name to add or drop someone from that row. The payments below update at once.</p>
+        <p className="hint">Tap a name to add or drop them.</p>
       </section>
     );
   },
@@ -177,8 +175,7 @@ const Settle = defineComponent({
     const allPaid = plan.length > 0 && plan.every((t) => taps.paid[t.from + ">" + t.to] === t.paise);
     return (
       <section className="block settle" aria-label="Settle up">
-        <h2>
-          <span>हिसाब</span> Settle up
+        <h2>Settle up
         </h2>
         {plan.length === 0 && <p className="square">{streaming ? "Adding it up…" : "Nobody owes anybody. All square."}</p>}
         <ul>
@@ -275,8 +272,7 @@ const PersonView = defineComponent({
     const mine = settle(rows).filter((t) => t.from === name || t.to === name);
     return (
       <section className="block person" aria-label={name}>
-        <h2>
-          <span>खाता</span> {name}
+        <h2>{name}
         </h2>
         <dl>
           <div>
@@ -322,8 +318,7 @@ const Breakdown = defineComponent({
     const max = Math.max(1, ...data.map((d) => d[1]));
     return (
       <section className="block breakdown" aria-label="Breakdown">
-        <h2>
-          <span>कहाँ गया</span> {props.by === "payer" ? "Who paid" : "Where it went"}
+        <h2>{props.by === "payer" ? "Who paid" : "Where it went"}
         </h2>
         <ul>
           {data.map(([k, v]) => (
@@ -348,9 +343,7 @@ const Note = defineComponent({
   description: "One short plain sentence: an assumption you made, or something the person should check. Never put amounts you calculated here.",
   props: z.object({ text: z.string().describe("At most 25 words") }),
   component: ({ props }) => (
-    <p className="block note">
-      <span aria-hidden="true">✎</span> {props.text}
-    </p>
+    <p className="block note">{props.text}</p>
   ),
 });
 
@@ -366,8 +359,7 @@ const Ask = defineComponent({
     const streaming = useIsStreaming();
     return (
       <section className="block ask" aria-label="Question">
-        <h2>
-          <span>पूछना था</span> Quick question
+        <h2>Quick question
         </h2>
         <p>{props.question}</p>
         <div className="opts">
